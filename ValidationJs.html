@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>
+        Validation
+        </title>
+        <script>
+            function Validation(){
+                var x= document.forms["myForm"]["fname"].value;
+                if (x==""){
+                alert("Please Enter your Name");
+                return false;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form name="myForm" onsubmit="Validation()">
+        Name <input type="text" name="fname">
+        <input type="submit" value="submit">
+        <p class="message"></p></form>
+    </body>
+</html>
