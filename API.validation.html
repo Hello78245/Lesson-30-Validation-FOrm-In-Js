@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>
+            Validation using API
+        </title>
+    </head>
+    <body>
+        <p>Enter a number and click Ok</p>
+        <input id="id3" type="number" min="300" max="600" required>
+        <button onclick="myFunction()">Ok</button>
+        <p id="result"></p>
+        <script>
+            function myFunction(){
+            var inObj=document.getElementById("id3");
+            if (!inObj.checkValidity()){
+                document.getElementById("result").innerHTML=inObj.validationMessage;
+            } else{
+                document.getElementById("result").innerHTML= "Input Ok";
+            }
+        }
+        </script>
+    </body>
+</html>
